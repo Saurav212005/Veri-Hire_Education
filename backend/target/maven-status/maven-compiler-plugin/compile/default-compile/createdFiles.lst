@@ -1,0 +1,13 @@
+com\jobintern\entity\Student.class
+com\jobintern\entity\Employee.class
+com\jobintern\repository\StudentRepository.class
+com\jobintern\entity\User.class
+com\jobintern\JobInternApplication.class
+com\jobintern\repository\PostRepository.class
+com\jobintern\repository\EmployeeRepository.class
+com\jobintern\config\WebConfig.class
+com\jobintern\controller\AuthController.class
+com\jobintern\repository\UserRepository.class
+com\jobintern\service\FraudDetectionService.class
+com\jobintern\controller\PostController.class
+com\jobintern\entity\Post.class

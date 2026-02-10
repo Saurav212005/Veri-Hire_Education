@@ -1,0 +1,24 @@
+# Task: Educational Job Portal Implementation
+
+- [x] Analyze existing frontend and backend structure <!-- id: 0 -->
+- [x] Design and Implement Database Integration
+    - [x] Setup/Verify Backend endpoints for Student & Employee (Spring Boot)
+    - [x] Create Database Schemas/Models (Student, Employee) - using JPA Entities
+- [/] Frontend Implementation
+    - [x] Setup Routing (React Router)
+    - [x] Create Pages:
+        - [x] Login (Common)
+        - [x] Signup (Tabs for Student/Employee)
+        - [x] Home (Jobs, Internships, Profile)
+    - [x] Implement Signup Logic
+        - [x] Student Form (Username, Password, ID Proof)
+        - [x] Employee Form (Username, Password, ID Proof, Company Email validation)
+        - [x] Success Popup
+- [/] Styling & UX
+    - [x] Professional Design (LinkedIn/Naukri inspired)
+    - [x] Inline CSS Styles / CSS-in-JS
+- [x] Verification
+    - [x] Try JDK_JAVA_OPTIONS for Maven (Failed - Environment Issue, documented in Walkthrough)
+    - [x] Fix Dependencies (Switched to H2)
+    - [x] Start Frontend
+    - [x] Manual Application Test (Ready for user)
